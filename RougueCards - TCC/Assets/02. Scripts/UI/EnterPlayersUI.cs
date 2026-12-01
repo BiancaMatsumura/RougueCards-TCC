@@ -38,6 +38,7 @@ public class EnterPlayersUI : MonoBehaviour
     [SerializeField] private AnimationCurve curvaAnimacao = AnimationCurve.EaseInOut(0, 0, 1, 1);
 
     public event System.Action OnSelectionComplete;
+    public event System.Action OnTransitionComplete;
 
     void Start()
     {
@@ -139,6 +140,8 @@ public class EnterPlayersUI : MonoBehaviour
         // Fade IN: preto some, revelando o jogo
         yield return StartCoroutine(Fade(1f, 0f, duracaoFadeIn));
         fadePretoCanvasGroup.blocksRaycasts = false;
+
+        OnTransitionComplete?.Invoke();
 
         // Só agora, com tudo terminado, desativa o painel de verdade
         enterPlayersPanel.SetActive(false);
