@@ -743,6 +743,28 @@ public partial class @Controls: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
+                    ""id"": ""8fa30af3-5b94-4ee3-822c-cc2546ebd24b"",
+                    ""path"": ""<Keyboard>/escape"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": "";Keyboard&Mouse;WASD_Player"",
+                    ""action"": ""Pause"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""61dbfe47-82bf-410e-818d-955cb4005a97"",
+                    ""path"": ""<Keyboard>/backspace"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": "";Keyboard&Mouse;SETAS_Player"",
+                    ""action"": ""Pause"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
                     ""id"": ""5c006339-5325-4703-a5cc-739c3e0816d4"",
                     ""path"": ""<Keyboard>/e"",
                     ""interactions"": """",
@@ -755,7 +777,7 @@ public partial class @Controls: IInputActionCollection2, IDisposable
                 {
                     ""name"": """",
                     ""id"": ""13a24353-f945-4ecc-a448-7bf6d5ccf831"",
-                    ""path"": ""<Keyboard>/rightCtrl"",
+                    ""path"": ""<Keyboard>/#(;)"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": "";SETAS_Player;Keyboard&Mouse"",
@@ -788,7 +810,7 @@ public partial class @Controls: IInputActionCollection2, IDisposable
                 {
                     ""name"": """",
                     ""id"": ""fc2fab83-1887-4f8e-a6e4-97e6707f1ac8"",
-                    ""path"": ""<Keyboard>/rightShift"",
+                    ""path"": ""<Keyboard>/period"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": "";SETAS_Player"",

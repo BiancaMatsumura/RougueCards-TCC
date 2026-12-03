@@ -58,7 +58,7 @@ public class PlayerInputManager : MonoBehaviour
             return;
         }
 
-        if (!arrowsUsed && keyboard.rightCtrlKey.wasPressedThisFrame)
+        if (!arrowsUsed && keyboard.enterKey.wasPressedThisFrame)
         {
             JoinPlayer(InputType.KeyboardArrows, null);
             return;

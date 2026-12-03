@@ -43,7 +43,7 @@ public class UI_Controller : MonoBehaviour
         // Garante a busca do Input no Awake para que o OnEnable/OnDisable funcione perfeitamente
         if (inputActions != null)
         {
-            pauseAction = inputActions.FindAction("Pause", true);
+            pauseAction = inputActions.FindAction("Pause", true).Clone();
         }
         else
         {

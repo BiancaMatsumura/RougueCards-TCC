@@ -154,7 +154,7 @@
     <engine:VisualElement name="HowToPlayContainer" picking-mode="Ignore" style="flex-grow: 1; position: absolute; width: 100%; height: 100%;">
         <engine:VisualElement name="HowToPlayMenu" picking-mode="Ignore" style="flex-grow: 1; width: 100%; height: 100%; background-image: url(&quot;project://database/Assets/05.%20Sprites/UI/TELA%20DE%20HOW%20TO%20PLAY.png?fileID=21300000&amp;guid=9975362b342ad3240ba3fe539be90508&amp;type=3#TELA DE HOW TO PLAY&quot;); align-items: center; justify-content: flex-end; display: flex; visibility: hidden;">
             <engine:VisualElement name="content" picking-mode="Ignore" style="flex-grow: 1; width: 1363px; height: 657px; max-height: 657px; align-items: center; bottom: 80px; padding-bottom: 12px;">
-                <engine:VisualElement picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/05.%20Sprites/UI/HOW%20TO%20PLAY.png?fileID=21300000&amp;guid=9030502cc7c7a044b82d28095409a738&amp;type=3#HOW TO PLAY&quot;); width: 100%; height: 100%; padding-top: 0; margin-top: 20px; margin-bottom: 20px;"/>
+                <engine:VisualElement picking-mode="Ignore" name="imagem" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/05.%20Sprites/UI/new/newHowToPlay.png?fileID=21300000&amp;guid=87d0d892ddfda8740b76330dcbdabc1e&amp;type=3#newHowToPlay&quot;); width: 100%; height: 100%; padding-top: 0; margin-top: 20px; margin-bottom: 20px;"/>
                 <engine:Button text="CLOSE" name="closeHTP" class="Button" style="width: 350px; height: 60px; font-size: 35px; margin-bottom: 2px;"/>
             </engine:VisualElement>
         </engine:VisualElement>
