@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1451fc0615ff940418d13f9d13c965ae, type: 3}
-  m_Name: Teste02
+  m_Name: P1_ColeteXP
   m_EditorClassIdentifier: Assembly-CSharp::TutorialMissionData
-  missionName: Mova-se
-  missionPlayer: 2
-  missionType: 1
-  missionReward: 50
+  missionName: Colete XP
+  PlayerID: 1
+  missionType: 7
+  XPReward: 10

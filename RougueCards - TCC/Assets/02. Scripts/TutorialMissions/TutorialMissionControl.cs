@@ -50,7 +50,7 @@ public class TutorialMissionControl : MonoBehaviour
     {
         foreach (var mission in missions)
         {
-            if (mission.missionPlayer != playerID || _pending.ContainsKey(mission))
+            if (mission.PlayerID != playerID || _pending.ContainsKey(mission))
                 continue;
 
             TMP_Text label = Instantiate(textPrefab, contents);
@@ -95,7 +95,7 @@ public class TutorialMissionControl : MonoBehaviour
 
     private void GiveReward(TutorialMissionData mission)
     {
-        if (mission.missionReward <= 0) return;
+        if (mission.XPReward <= 0) return;
 
         if (playerProgress == null)
         {
@@ -103,7 +103,7 @@ public class TutorialMissionControl : MonoBehaviour
             return;
         }
 
-        Debug.Log($"[Tutorial] P{playerID} concluiu '{mission.missionName}': +{mission.missionReward} XP");
-        playerProgress.AddXP(mission.missionReward);
+        Debug.Log($"[Tutorial] P{playerID} concluiu '{mission.missionName}': +{mission.XPReward} XP");
+        playerProgress.AddXP(mission.XPReward);
     }
 }

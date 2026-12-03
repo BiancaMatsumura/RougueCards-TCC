@@ -101,6 +101,13 @@ public class HealthPickup : MonoBehaviour
         if (!CanReceiveHeal(playerHealth)) return;
 
         playerHealth.Heal(healAmount);
+
+        PlayerStats stats = other.GetComponent<PlayerStats>();
+        if (stats != null)
+        {
+            stats.ReportFirstLife();
+        }
+
         Destroy(gameObject);
     }
 

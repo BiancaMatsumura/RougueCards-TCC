@@ -4,12 +4,12 @@ using UnityEngine;
 public class TutorialMissionData : ScriptableObject
 {
     public string missionName;
-    public int missionPlayer; 
+    public int PlayerID; 
     public PlayerTutorialMissionType missionType;
-    public int missionReward;
+    public int XPReward;
 }
 
 public enum PlayerTutorialMissionType
 {
-    None, Move, Attack, UseCard, UseWeapon, UseAbility, DefeatEnemy, DefeatBoss
+    Move, Attack, SelectCard, UseWeapon, UseAbility, DefeatEnemy, DefeatBoss, TakeXP, TakeLife, DefeatSpecialEnemy, UseSpecialAbility
 }

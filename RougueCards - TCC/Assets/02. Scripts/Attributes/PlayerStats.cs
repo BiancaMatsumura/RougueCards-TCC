@@ -34,6 +34,43 @@ namespace RougueCards.Attributes
         public int kills = 0;
         public int xpCollected = 0;
 
+        private bool hasReportedFirstXP;
+        private bool hasReportedFirstLife;
+        private bool hasReportedFirstSpecialKill;
+        private bool hasReportedFirstCard;
+
+        public void ReportFirstXP()
+        {
+            if (hasReportedFirstXP) return;
+
+            TutorialEvents.Report(playerID, PlayerTutorialMissionType.TakeXP);
+            hasReportedFirstXP = true;
+        }
+
+        public void ReportFirstLife()
+        {
+            if (hasReportedFirstLife) return;
+
+            TutorialEvents.Report(playerID, PlayerTutorialMissionType.TakeLife);
+            hasReportedFirstLife = true;
+        }
+
+        public void ReportFirstSpecialKill()
+        {
+            if (hasReportedFirstSpecialKill) return;
+
+            TutorialEvents.Report(playerID, PlayerTutorialMissionType.DefeatSpecialEnemy);
+            hasReportedFirstSpecialKill = true;
+        }
+
+        public void ReportFirstCard()
+        {
+            if (hasReportedFirstCard) return;
+
+            TutorialEvents.Report(playerID, PlayerTutorialMissionType.SelectCard);
+            hasReportedFirstCard = true;
+        }
+
         private void Awake()
         {
             inventoryCards ??= new List<CardData>();

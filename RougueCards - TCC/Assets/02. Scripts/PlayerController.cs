@@ -23,6 +23,7 @@ public class PlayerController : MonoBehaviour
     private Vector3 baseCenter;
     private ReviveInteraction _reviveInteraction;
     private DownedState _downedState;
+    private bool hasReportedFirstMove;
 
     void Awake()
     {
@@ -102,11 +103,13 @@ public class PlayerController : MonoBehaviour
             velocity.y = -2f;
 
         float currentSpeed = pStats != null ? pStats.stats.MoveSpeed.Value : speed;
-        
+
         if (distancePower != null && pStats != null)
             currentSpeed *= distancePower.GetSpeedMultiplier(pStats.playerID);
 
         Vector3 move = new(moveInput.x, 0, moveInput.y);
+
+        ReportFirstMove(move);
 
         if (move != Vector3.zero)
         {
@@ -121,6 +124,17 @@ public class PlayerController : MonoBehaviour
 
 
         UpdateAnimator(move, currentSpeed); //grounded  
+    }
+
+    private void ReportFirstMove(Vector3 move)
+    {
+        if (hasReportedFirstMove) return;
+
+        // Ignora input muito pequeno (ex.: drift do analógico)
+        if (move.sqrMagnitude < 0.04f) return;
+
+        TutorialEvents.Report(pStats.playerID, PlayerTutorialMissionType.Move);
+        hasReportedFirstMove = true;
     }
 
     private void UpdateAnimator(Vector3 move, float currentSpeed) //bool grounded)

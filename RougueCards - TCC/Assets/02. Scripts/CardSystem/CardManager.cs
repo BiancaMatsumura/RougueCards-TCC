@@ -305,6 +305,11 @@ public class CardManager : MonoBehaviour
             OnBossCardPicked?.Invoke(data);
 
         HidePanel();
+
+        if (decider != null)
+        {
+            decider.ReportFirstCard();
+        }
     }
 
     public void ApplyInstantEffect(CardData data)

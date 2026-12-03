@@ -120,9 +120,9 @@ public class XP : MonoBehaviour
 
             if (playerProgress != null)
             {
-      
+
                 playerProgress.AddXP(finalXP);
-                popusManager.POPUP(other.gameObject.transform.position, xpValue ,1);
+                popusManager.POPUP(other.gameObject.transform.position, xpValue, 1);
                 Debug.Log($"XP Coletado: {finalXP} (Base: {xpValue} x Bônus: {multiplier})");
             }
 
@@ -130,6 +130,7 @@ public class XP : MonoBehaviour
             if (stats != null)
             {
                 stats.AddXPCollected(finalXP);
+                stats.ReportFirstXP();
             }
 
             Destroy(gameObject);

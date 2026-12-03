@@ -51,6 +51,8 @@ public class DistancePowerController : MonoBehaviour
     public PowerWave powerWave;
     public event System.Action<Vector3> OnPowerActivated;
 
+    private bool hasReportedFirstPower;
+
     void Awake()
     {
         var root = GetComponent<UIDocument>().rootVisualElement;
@@ -72,6 +74,15 @@ public class DistancePowerController : MonoBehaviour
         _powerP2 = maxPower;
 
         OnPowerActivated += powerWave.Activate;
+    }
+
+    private void ReportFirstPower()
+    {
+        if (hasReportedFirstPower) return;
+
+        TutorialEvents.Report(1, PlayerTutorialMissionType.UseSpecialAbility);
+        TutorialEvents.Report(2, PlayerTutorialMissionType.UseSpecialAbility);
+        hasReportedFirstPower = true;
     }
 
     void Update()
@@ -169,7 +180,7 @@ public class DistancePowerController : MonoBehaviour
     private IEnumerator PowerRoutine()
     {
         float pulseDuration = 0.4f;
-        float pulseScale = 1.05f; 
+        float pulseScale = 1.05f;
 
         for (int i = 0; i < 3; i++)
         {
@@ -204,7 +215,8 @@ public class DistancePowerController : MonoBehaviour
         var (p1, p2) = splitManager.Players;
         Vector3 center = (p1.position + p2.position) / 2f;
         OnPowerActivated?.Invoke(center);
-        _canRecharge = false; 
+        ReportFirstPower();
+        _canRecharge = false;
     }
 
     /// <summary>Verifica se 'from' está com o forward apontando para 'to' dentro do threshold.</summary>
