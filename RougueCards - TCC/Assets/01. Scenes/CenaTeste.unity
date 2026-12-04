@@ -10972,16 +10972,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   allpopups:
   - popupObject: {fileID: 3275478577047763384, guid: 4f4f6525f70aa414daa2f1ea80d890d5, type: 3}
-    Limit: 12
+    Limit: 180
     existentpopups: []
     GroundDistance: 1.33
     BeforSimble: '-'
     Message: Lore
   - popupObject: {fileID: 3275478577047763384, guid: c9bf33d5254ee6d4d9e14c9a652f3320, type: 3}
-    Limit: 12
+    Limit: 286
     existentpopups: []
     GroundDistance: 1.72
     BeforSimble: +
+    Message: Lore
+  - popupObject: {fileID: 3275478577047763384, guid: e5f84eb710782174ea2cf66aaf01be81, type: 3}
+    Limit: 187
+    existentpopups: []
+    GroundDistance: 1.72
+    BeforSimble: 
+    Message: Lore
+  - popupObject: {fileID: 3275478577047763384, guid: e5f84eb710782174ea2cf66aaf01be81, type: 3}
+    Limit: 84
+    existentpopups: []
+    GroundDistance: 1.72
+    BeforSimble: 
     Message: Lore
   cameall: {fileID: 1534837037}
   came1: {fileID: 643060764}
