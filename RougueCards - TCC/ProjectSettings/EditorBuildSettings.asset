@@ -9,8 +9,14 @@ EditorBuildSettings:
     path: Assets/01. Scenes/MainMenu.unity
     guid: b529115a6b38a594db018e815bce11d9
   - enabled: 1
+    path: Assets/01. Scenes/ContextoInicial.unity
+    guid: 9729cc41f18125b4c8119533eba7efb9
+  - enabled: 1
     path: Assets/01. Scenes/CenaTeste.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/01. Scenes/ContextoFinal.unity
+    guid: e58729027e8563342b114feb3067844e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

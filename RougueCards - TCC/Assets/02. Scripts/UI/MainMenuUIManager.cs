@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
@@ -24,6 +25,8 @@ public class MainMenuUIManager : MonoBehaviour
     public AudioSource clickSound;
 
     public string levelToLoad = "NomeDaCena";
+
+    [SerializeField] private Fade sceneLoader;
     void Awake()
     {
         var root = uiDocument.rootVisualElement;
@@ -62,7 +65,7 @@ public class MainMenuUIManager : MonoBehaviour
     private void PlayLevel(string levelToLoad)
     {
         Time.timeScale = 1;
-        SceneManager.LoadScene(levelToLoad);
+        sceneLoader.StartFade(levelToLoad);
         clickSound.Play();
     }
 

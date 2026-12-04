@@ -37,6 +37,8 @@ public class UI_Controller : MonoBehaviour
     private Button finalRestartButton;
     private Button finalMainMenuButton;
     private Button finalQuitButton;
+    [SerializeField] private Fade sceneLoader;
+    [SerializeField] private string finalSceneName;
 
     void Awake()
     {
@@ -263,18 +265,7 @@ public class UI_Controller : MonoBehaviour
     }
     void HandleGameCompleted()
     {
-        isPaused = true;
-        Time.timeScale = 0;
-
-        if (finalScreen != null)
-        {
-            finalScreen.style.display = DisplayStyle.Flex;
-            finalScreen.pickingMode = PickingMode.Position;
-        }
-
-        StartCoroutine(RefreshInputModule());
-
-        if (clickSound != null) clickSound.Play();
+        sceneLoader.StartFade(finalSceneName);
     }
 
     // --- Ações comuns ---

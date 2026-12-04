@@ -1,6 +1,8 @@
 using NUnit.Framework;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using static UnityEngine.Timeline.DirectorControlPlayable;
 
 /// <summary>
 /// Painel de cheats para testes rápidos durante o jogo.
@@ -26,9 +28,13 @@ public class CheatManager : MonoBehaviour
     [SerializeField] private Key nextwavenoclear = Key.F7;
     [SerializeField] private Key stopenemys = Key.F8;
     [SerializeField] private Key wavepower = Key.F9;
+    [SerializeField] private Key allStageComplete = Key.F10;
 
     private bool godMode = false;
     private bool isfreeze = false;
+
+    [SerializeField] private Fade sceneLoader;
+    [SerializeField] private string sceneName;
     void Update()
     {
         if (!cheatsEnabled)
@@ -78,8 +84,37 @@ public class CheatManager : MonoBehaviour
         {
             WaveP();
         }
+        if (kb[allStageComplete].wasPressedThisFrame)
+        {
+            CompleteAllStages();
+        }
+    }
+    private void OnEnable()
+    {
+        
+        playerProgress.OnAllStagesCompleted += AllStageComplete;
+
+
+    }
+    private void OnDisable()
+    {
+        
+        playerProgress.OnAllStagesCompleted -= AllStageComplete;
     }
 
+    private void CompleteAllStages()
+    {
+        if (playerProgress == null) return;
+
+        playerProgress.currentStage = playerProgress.xpPerStage.Length;
+        playerProgress.currentXP = 0;
+        playerProgress.bossAlive = false;
+        playerProgress.FinishGame(); // dispara o evento
+    }
+    private void AllStageComplete()
+    {
+        sceneLoader.StartFade(sceneName);
+    }
 
     private void WaveP()
     {
