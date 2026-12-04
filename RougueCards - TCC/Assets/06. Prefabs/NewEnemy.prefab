@@ -169,7 +169,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damage: 10
-  damageInterval: 1
+  damageInterval: 0.16
 --- !u!114 &4810684557102577108
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -182,9 +182,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6d361aa2345dad4a9e0ca70ad6a0e66, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  flashColor: {r: 1, g: 0, b: 0, a: 1}
+  flashColor: {r: 1, g: 1, b: 1, a: 1}
   flashDuration: 0.1
-  flashIntensity: 3
+  flashIntensity: 4.21
   hitsound: {fileID: 7740249721388357540}
 --- !u!82 &7740249721388357540
 AudioSource:
@@ -297,4 +297,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Knockback
   rigidbodys: {fileID: 542973585866644192}
   force: 3.12
-  Duration: 1.33
+  Duration: 0.92
+  maxExecutions: 3

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: DoubleAxe
   m_EditorClassIdentifier: 
   controler: {fileID: 22100000, guid: 9bdc659e9054cda48bd1b990b7c8bb77, type: 2}
-  baseDamage: 15
+  baseDamage: 7
   comboWindowMultiplier: 2
   comboMax: 2
   WeaponPrefab: {fileID: 8635893145716036386, guid: bd545dec991043940becefc930873f8f, type: 3}

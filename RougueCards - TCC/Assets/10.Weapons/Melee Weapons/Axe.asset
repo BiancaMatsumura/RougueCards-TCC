@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Axe
   m_EditorClassIdentifier: 
   controler: {fileID: 22100000, guid: 9bdc659e9054cda48bd1b990b7c8bb77, type: 2}
-  baseDamage: 5
+  baseDamage: 2
   comboWindowMultiplier: 2
   comboMax: 2
   WeaponPrefab: {fileID: 8635893145716036386, guid: 107e2b85fb2adda43a5c7d56bdd0b01d, type: 3}

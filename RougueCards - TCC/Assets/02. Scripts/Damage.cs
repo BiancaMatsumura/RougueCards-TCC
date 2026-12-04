@@ -11,6 +11,7 @@ public class Damage : MonoBehaviour
     public Collider principleCollider;
     [SerializeField] private float frametime = 0.2f;
     [SerializeField] private float KnockForceTest;
+    public float delay;
 
     private Shooter shooter;
     void Awake()
@@ -20,7 +21,7 @@ public class Damage : MonoBehaviour
         shooter = GetComponentInParent<Shooter>();
     }
 
-    void OnTriggerEnter(Collider other)
+   /* void OnTriggerEnter(Collider other)
     {
 
         if (other.CompareTag("Enemy"))
@@ -34,8 +35,44 @@ public class Damage : MonoBehaviour
         
             else { Debug.Log("enemy n�o encontrado"); }
         }
+    }*/
+
+    void OnTriggerEnter(Collider other)
+    {
+        DamageC(other);
+    }
+    void OnTriggerStay(Collider other)
+    {
+        DamageS(other);
     }
 
+    void DamageS(Collider other)
+    {
+          if (other.CompareTag("Enemy"))
+        {
+            var health = other.GetComponent<Health>();
+            var knock = other.GetComponent<Knockback>();
+            var enemy = other.GetComponent<Enemy>();
+            if (health != null)
+                health.TakeDamage(damage, pStats);
+        
+            else { Debug.Log("enemy n�o encontrado"); }
+        }
+    }
+     void DamageC(Collider other)
+    {
+          if (other.CompareTag("Enemy"))
+        {
+            var health = other.GetComponent<Health>();
+            var knock = other.GetComponent<Knockback>();
+            var enemy = other.GetComponent<Enemy>();
+            StartCoroutine(knock.ApplyKnockbackPerson(other.gameObject.transform.position - gameObject.transform.position, 1.9f, 0.3f));
+            if (health != null)
+                health.TakeDamage(damage, pStats);
+        
+            else { Debug.Log("enemy n�o encontrado"); }
+        }
+    }
     public void ColiderBlink() 
     {
         StartCoroutine(FastReturn());
@@ -43,6 +80,7 @@ public class Damage : MonoBehaviour
     }
     IEnumerator FastReturn() 
     {
+        yield return new WaitForSeconds(delay);
         principleCollider.enabled = true;
         yield return new WaitForSeconds(frametime);
         principleCollider.enabled = false;

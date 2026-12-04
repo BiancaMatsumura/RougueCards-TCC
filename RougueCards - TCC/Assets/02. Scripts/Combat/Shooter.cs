@@ -58,7 +58,7 @@ public class Shooter : MonoBehaviour
 
         if (!IsInCombo)
         {
-            StartCoroutine(ComboTimer());
+           // StartCoroutine(ComboTimer());
             Debug.Log("combo start");
         }
         StartCoroutine(BeguinAtack());
@@ -66,10 +66,14 @@ public class Shooter : MonoBehaviour
     }
     IEnumerator BeguinAtack()
     {
+       
         yield return new WaitForSeconds(CoolDownBetween);
+         if(life._isDead) yield break;
         counter++;
+        string Ataque = "Atack1";
+        control.Play(Ataque);
+        damage.ColiderBlink();
         SlashVfx();
-        ComboSteps(ComboLengthMax);
         Debug.Log(counter);
         
     }
@@ -89,26 +93,7 @@ public class Shooter : MonoBehaviour
         Debug.Log("time out Corroutine off");
     }
 
-    void ComboSteps(int StepsLength)
-    {
-        
-        if (!IsInCombo) return;
-
-        if (counter > StepsLength)
-        {
-            counter = 0;
-            BacktoTrigger();
-            return;
-        }
-
-       
-        string Ataque = "Atack";
-        string Next = Ataque + counter;
-
-        control.Play(Next);
-        damage.ColiderBlink();
-        // FUTURO: dano aqui pode usar weaponData.baseDamage
-    }
+   
 
     void BacktoTrigger()
     {

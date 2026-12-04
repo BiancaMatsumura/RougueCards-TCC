@@ -11163,7 +11163,7 @@ MonoBehaviour:
   playerID: 2
   stats:
     MaxHP:
-      BaseValue: 396.9
+      BaseValue: 150
       additiveBonus: 0
       multiplierBonus: 1
     HPRegen:
@@ -11304,7 +11304,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerID: 2
-  maxHealth: 300
+  maxHealth: 150
   currentHealth: 0
   pStats: {fileID: 0}
   lastAttacker: {fileID: 0}

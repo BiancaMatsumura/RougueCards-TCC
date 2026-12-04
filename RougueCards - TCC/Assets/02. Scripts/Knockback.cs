@@ -6,6 +6,21 @@ public class Knockback : MonoBehaviour
     public Rigidbody rigidbodys;
     public float force;
     public float Duration;
+    public int maxExecutions = 3;
+    private int currentExecutions = 0;
+
+    IEnumerator MinhaCoroutine()
+    {
+    if (currentExecutions >= maxExecutions)
+        yield break;
+
+    currentExecutions++;
+
+    // Seu código aqui
+    yield return new WaitForSeconds(2f);
+
+    currentExecutions--;
+    }
     void Start()
     {
         rigidbodys = gameObject.GetComponent<Rigidbody>();

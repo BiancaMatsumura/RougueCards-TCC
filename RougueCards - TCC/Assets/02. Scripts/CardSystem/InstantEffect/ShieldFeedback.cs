@@ -47,7 +47,7 @@ public class ShieldFeedback : MonoBehaviour
         if (blockSound != null) audioSource.PlayOneShot(blockSound);
 
         FindFirstObjectByType<PopusManager>()
-            ?.POPUPMensage(transform.position, "BLOQUEADO!", 2);
+            ?.POPUPMensage(transform.position, "BLOQUEADO!", 3);
 
         StopAllCoroutines();
         StartCoroutine(Pulse());

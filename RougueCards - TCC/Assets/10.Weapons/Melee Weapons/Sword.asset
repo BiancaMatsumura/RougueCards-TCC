@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Sword
   m_EditorClassIdentifier: 
   controler: {fileID: 22100000, guid: b0f06f27f8924cd41a01f2547964cb1a, type: 2}
-  baseDamage: 20
+  baseDamage: 10
   comboWindowMultiplier: 2
   comboMax: 2
   WeaponPrefab: {fileID: 8635893145716036386, guid: 0b6ea8e538fb2724c9d0fd3353933772, type: 3}

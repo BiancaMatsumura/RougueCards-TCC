@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Katana
   m_EditorClassIdentifier: 
   controler: {fileID: 22100000, guid: 9bdc659e9054cda48bd1b990b7c8bb77, type: 2}
-  baseDamage: 25
+  baseDamage: 12
   comboWindowMultiplier: 2
   comboMax: 2
   WeaponPrefab: {fileID: 8635893145716036386, guid: 21abace08f753da47996b3c0e55d0d98, type: 3}
