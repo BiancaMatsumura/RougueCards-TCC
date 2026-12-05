@@ -931,7 +931,7 @@ MonoBehaviour:
       additiveBonus: 0
       multiplierBonus: 1
     Damage:
-      BaseValue: 1.7
+      BaseValue: 2
       additiveBonus: 0
       multiplierBonus: 1
     CritChance:

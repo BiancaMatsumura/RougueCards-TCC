@@ -19,9 +19,11 @@ public class BossFightManager : MonoBehaviour
     private bool _nextWavePending;
 
     [SerializeField] private EnemySpawner spawner;
+    [SerializeField] private BossRequirementsUI requirementsUI;
 
     void Start()
     {
+        playerProgress.ResetXP();
         playerProgress.bossAlive = false;
         cardManager.OnPanelClosed += OnPanelClosed;
 
@@ -32,6 +34,7 @@ public class BossFightManager : MonoBehaviour
             _p2 = p2.GetComponent<PlayerStats>();
         };
         bossHUD.Hide();
+        requirementsUI.Esconder();
     }
 
     void Update()
@@ -41,6 +44,9 @@ public class BossFightManager : MonoBehaviour
         if (_p1 == null || _p2 == null) return;
 
         var condition = bosses[_currentBossIndex];
+
+        requirementsUI.Atualizar(condition, playerProgress.currentStage,
+                         _p1.kills + _p2.kills, Time.timeSinceLevelLoad);
 
         float xpProgress = condition.xpStageRequired > 0
     ? (float)playerProgress.currentStage / condition.xpStageRequired : -1f;
@@ -71,6 +77,7 @@ public class BossFightManager : MonoBehaviour
 
     void TriggerBoss(ArcanoMaior condition)
     {
+        requirementsUI.Esconder();
         _bossAlive = true;
         playerProgress.bossAlive = true;
         spawner.StopSpawning();

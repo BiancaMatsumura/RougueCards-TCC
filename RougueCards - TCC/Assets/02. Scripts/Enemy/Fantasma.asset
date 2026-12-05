@@ -18,7 +18,7 @@ MonoBehaviour:
   SpawPercent: 33
   speed: 3
   maxHealth: 30
-  damageToPlayer: 7
+  damageToPlayer: 3
   xpValue: 20
   modelScale: 1
   damageSound: {fileID: 8300000, guid: 986f492ba4744e34a8a03248837799a7, type: 3}

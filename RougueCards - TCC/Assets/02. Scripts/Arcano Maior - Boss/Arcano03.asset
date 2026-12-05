@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bossName: Arcano 03
   bossEnemyData: {fileID: 11400000, guid: 29363f7686076ff44a1a9766085a6050, type: 2}
-  xpStageRequired: 6
-  killsRequired: 60
-  timeRequired: 180
+  xpStageRequired: 11
+  killsRequired: 170
+  timeRequired: 330
   rewardCards:
   - {fileID: 11400000, guid: baddeb682fc06684bbff06f155d549de, type: 2}
   - {fileID: 11400000, guid: 852e2ba147eedf64bae45b647ad1362a, type: 2}

@@ -260,6 +260,12 @@ public class CardManager : MonoBehaviour
             controllers = null;
             bossPool = null; // <- novo
             OnPanelClosed?.Invoke();
+
+            if (controllers != null)
+            {
+                foreach (var c in controllers)
+                    c.Dispose();
+            }
         }
     }
 

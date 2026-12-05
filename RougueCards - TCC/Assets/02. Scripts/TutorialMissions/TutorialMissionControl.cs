@@ -65,16 +65,18 @@ public class TutorialMissionControl : MonoBehaviour
 
     private void HandleAction(int actionPlayerID, PlayerTutorialMissionType type)
     {
-        if (!_started || actionPlayerID != playerID) return;
+        if (!_started || actionPlayerID != playerID || _pending.Count == 0) return;
 
-        // Lista separada para poder remover itens do dicionário
-        var completed = new List<TutorialMissionData>();
+        // Só cria a lista se houver alguma missão para concluir
+        List<TutorialMissionData> completed = null;
 
         foreach (var mission in _pending.Keys)
         {
             if (mission.missionType == type)
-                completed.Add(mission);
+                (completed ??= new List<TutorialMissionData>()).Add(mission);
         }
+
+        if (completed == null) return;
 
         foreach (var mission in completed)
         {

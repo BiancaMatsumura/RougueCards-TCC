@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: PlayerProgress
   m_EditorClassIdentifier: 
   currentXP: 0
-  currentStage: 3
-  xpPerStage: 6400000096000000c8000000fa0000002c010000
+  currentStage: 1
+  xpPerStage: 8200000082000000a0000000be000000dc000000fa0000001801000036010000540100007201000090010000
   bossAlive: 0

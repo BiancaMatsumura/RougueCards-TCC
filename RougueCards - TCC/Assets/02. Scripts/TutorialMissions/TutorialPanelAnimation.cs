@@ -11,6 +11,8 @@ public class TutorialPanelAnimation : MonoBehaviour
     [SerializeField] private TutorialMissionControl[] missionControls;
     [SerializeField, Min(0f)] private float hideDelay = 1.5f;
 
+    [SerializeField] private CanvasGroup canvasGroup;
+
     private readonly HashSet<int> _finishedPlayers = new();
     private bool _hideStarted;
 
@@ -60,10 +62,17 @@ public class TutorialPanelAnimation : MonoBehaviour
 
     public void HidePanelQuickly()
     {
-        gameObject.SetActive(false);
+        canvasGroup.alpha = 0f;
+        canvasGroup.interactable = false;
+        canvasGroup.blocksRaycasts = false;
     }
+
     public void ShowPanelQuickly()
     {
-        gameObject.SetActive(true);
+        canvasGroup.alpha = 1f;
+        canvasGroup.interactable = true;
+        canvasGroup.blocksRaycasts = true;
     }
+
+
 }

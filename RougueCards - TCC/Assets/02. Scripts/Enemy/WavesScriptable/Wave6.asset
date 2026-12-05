@@ -25,7 +25,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 32c3e8d17e34d4844b879eaa86e2e182, type: 2}
   - {fileID: 11400000, guid: 9477e5eaedeeef04d8b38d0a4d180c07, type: 2}
   - {fileID: 11400000, guid: b63acc000fe550142a66de7516d1c09a, type: 2}
-  - {fileID: 11400000, guid: 67681626dc1d9bf4fb0cebe87aec4fb3, type: 2}
   - {fileID: 11400000, guid: bfc33a0bcf8aaa84ca71538d00e013e8, type: 2}
   HasCaoticEvents: 1
   CaoticGameObjects:

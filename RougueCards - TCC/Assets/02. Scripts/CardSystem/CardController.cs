@@ -18,7 +18,13 @@ public class CardController
     private bool isFlipped = false;
     private bool isAnimating = false;
     private bool picked = false;
+    private Coroutine flipRoutine;
 
+    private void TryFlip()
+    {
+        if (isAnimating || picked) return;
+        flipRoutine = host.StartCoroutine(Flip());
+    }
     public CardController(MonoBehaviour host, VisualElement root, CardData data, int slotIndex)
     {
         this.host = host;
@@ -34,26 +40,52 @@ public class CardController
         flipButton = panel.Q<Button>("flip");
         pickUpButton = panel.Q<Button>("pickUp");
 
+
+        //---------------------------------//
+
         PopulateFront(front, data);
-        back.style.display = DisplayStyle.None;
+        ResetVisual();
 
         flipButton.clicked += TryFlip;
-
-        pickUpButton.clicked += () =>
-        {
-            if (picked) return;
-
-            picked = true;
-
-            Debug.Log($"[CARD PICK] {data.cardName} | Weapon: {data.rangedWeapon}");
-
-            OnPickUp?.Invoke(data);
-        };
-
-        card.RegisterCallback<ClickEvent>(_ => TryFlip());
+        pickUpButton.clicked += PickUp;
+        card.RegisterCallback<ClickEvent>(OnCardClicked);
 
         Debug.Log($"[CARD SPAWN] {data.cardName} | Weapon: {data.rangedWeapon}");
     }
+
+
+    private void ResetVisual()
+    {
+        front.style.display = DisplayStyle.Flex;
+        back.style.display = DisplayStyle.None;
+        card.style.scale = new Scale(Vector3.one);
+    }
+
+    private void OnCardClicked(ClickEvent evt) => TryFlip();
+
+    private void PickUp()
+    {
+        if (picked) return;
+        picked = true;
+
+        Debug.Log($"[CARD PICK] {data.cardName} | Weapon: {data.rangedWeapon}");
+        OnPickUp?.Invoke(data);
+    }
+
+    public void Dispose()
+    {
+        flipButton.clicked -= TryFlip;
+        pickUpButton.clicked -= PickUp;
+        card.UnregisterCallback<ClickEvent>(OnCardClicked);
+        OnPickUp = null;
+
+        if (flipRoutine != null && host != null)
+            host.StopCoroutine(flipRoutine);
+
+        ResetVisual();
+    }
+
+
 
     private void PopulateFront(VisualElement side, CardData d)
     {
@@ -75,12 +107,6 @@ public class CardController
     }
 
     public void FocusFlip() => flipButton.Focus();
-
-    private void TryFlip()
-    {
-        if (isAnimating || picked) return;
-        host.StartCoroutine(Flip());
-    }
 
     private IEnumerator Flip()
     {

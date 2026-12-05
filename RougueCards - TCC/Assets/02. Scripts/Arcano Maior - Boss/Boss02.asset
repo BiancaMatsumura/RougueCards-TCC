@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Boss02
   m_EditorClassIdentifier: 
   enemyName: Arcano 02
-  visualPrefab: {fileID: 1338481006240149234, guid: c243c2707810bdd4d9c72f38b23e2ccb, type: 3}
+  visualPrefab: {fileID: 1338481006240149234, guid: bd435d3794f67a6489dcc559d80d9309, type: 3}
   animatorController: {fileID: 0}
   SpawPercent: 100
   speed: 3.5
