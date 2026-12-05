@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: InstaKill
   m_EditorClassIdentifier: Assembly-CSharp::CardData
-  cardName: One Hit Kill
+  cardName: Six Of Wands
   description: One strike. One kill.
   cardImage: {fileID: -156791666, guid: b3967a7f6a2361d43b58934f634ef79e, type: 3}
   xpRequired: 0

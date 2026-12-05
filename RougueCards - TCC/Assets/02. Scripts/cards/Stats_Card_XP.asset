@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: Stats_Card_XP
   m_EditorClassIdentifier: 
-  cardName: Carta de XP
-  description: +0.5% ganho de XP
+  cardName: King Of Pentacles
+  description: +5% ganho de XP
   cardImage: {fileID: -600695723, guid: c77ba7c24dd04614883159e3374f0634, type: 3}
   xpRequired: 0
   bossOnly: 0

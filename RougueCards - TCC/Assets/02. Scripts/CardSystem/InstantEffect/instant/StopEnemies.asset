@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: StopEnemies
   m_EditorClassIdentifier: Assembly-CSharp::CardData
-  cardName: Stop Enemies
+  cardName: Nine Of Swords
   description: Stop the chaos in its tracks. 5 Seconds
   cardImage: {fileID: -843294299, guid: f2cac07028e5900468330d6f0c6082fe, type: 3}
   xpRequired: 0

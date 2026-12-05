@@ -19,7 +19,7 @@ MonoBehaviour:
   bossOnly: 1
   effectType: 0
   statToUpgrade: 10
-  upgradeValue: 5
+  upgradeValue: 0.5
   isPercentage: 1
   rangedWeapon: {fileID: 0}
   meleeWeapon: {fileID: 0}

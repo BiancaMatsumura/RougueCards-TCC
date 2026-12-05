@@ -143,6 +143,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db961e132b835034eb773e2548e0e52a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthPickup
-  healAmount: 10
+  healAmount: 5
   speed: 2
   updateTargetRate: 0.2

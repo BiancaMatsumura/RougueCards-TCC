@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: Shotgun
   m_EditorClassIdentifier: 
   bulletPrefab: {fileID: 2591478938443851655, guid: 4da235d5478e23240bfd169fe826c184, type: 3}
-  fireRate: 3
+  fireRate: 5
   range: 7
   damage: 7
   lifetime: 3
   BM: 0
-  DestroyOnContact: 0
+  DestroyOnContact: 1
   pellets: 5
   spread: 20
   shootSound: {fileID: 8300000, guid: a3690d86ddbb44e47ad486e9d5fd2bc2, type: 3}

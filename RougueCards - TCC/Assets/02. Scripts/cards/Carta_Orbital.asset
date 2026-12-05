@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: Carta_Orbital
   m_EditorClassIdentifier: 
-  cardName: Obital Gun
+  cardName: Eight Of Wands
   description: 'Oracle: protect her Cartomante: Katana'
   cardImage: {fileID: -2057397144, guid: 50c2d37dd12400b498edc633f3f47b2a, type: 3}
   xpRequired: 0

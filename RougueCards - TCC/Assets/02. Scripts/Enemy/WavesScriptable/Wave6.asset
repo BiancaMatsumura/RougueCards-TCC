@@ -30,4 +30,3 @@ MonoBehaviour:
   HasCaoticEvents: 1
   CaoticGameObjects:
   - {fileID: 97078503559723508, guid: 315ceeffc87d52a4cabb00f9ac8fd423, type: 3}
-  - {fileID: 5070605873663505100, guid: 6cd8d40812c30a544b9fafec15224ca8, type: 3}

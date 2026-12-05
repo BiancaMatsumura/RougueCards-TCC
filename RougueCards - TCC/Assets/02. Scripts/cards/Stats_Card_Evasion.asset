@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: Stats_Card_Evasion
   m_EditorClassIdentifier: 
-  cardName: Coleta de Recursos
+  cardName: Page Of Swords
   description: +2% Evasion
   cardImage: {fileID: 637756241, guid: 8681dc0492420e741a7434d137bc914b, type: 3}
   xpRequired: 0

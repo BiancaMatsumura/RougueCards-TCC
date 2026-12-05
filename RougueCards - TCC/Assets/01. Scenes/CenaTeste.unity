@@ -20681,12 +20681,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Waves:
-  - {fileID: 11400000, guid: 33ba33227d3b3d340af8129088a90097, type: 2}
   - {fileID: 11400000, guid: b2917be3878d15d4688f5116257889f4, type: 2}
-  - {fileID: 11400000, guid: ee0f74f7f9e547440858facf17249425, type: 2}
   - {fileID: 11400000, guid: 15c5ff4b456459b448bf3f26edb05a28, type: 2}
-  - {fileID: 11400000, guid: 701779e15bf67ab4cbcd89f684eedc84, type: 2}
-  - {fileID: 11400000, guid: dee2bd91279d7774686bb756e3309d69, type: 2}
   - {fileID: 11400000, guid: 5713e0158ea8f5c4ba6e7e11db0c069c, type: 2}
   hordaAtual: 0
   ancorcaos: {fileID: 461027853}

@@ -903,7 +903,7 @@ MonoBehaviour:
       additiveBonus: 0
       multiplierBonus: 1
     HPRegen:
-      BaseValue: 10
+      BaseValue: 0.5
       additiveBonus: 0
       multiplierBonus: 1
     Overheal:

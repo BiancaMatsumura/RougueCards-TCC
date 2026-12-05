@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: Shield
   m_EditorClassIdentifier: Assembly-CSharp::CardData
-  cardName: Shield
+  cardName: Knight Of Swords
   description: Block the next hits. 2 Times
   cardImage: {fileID: -2113420551, guid: b73170c98b0687049a11fe892d9d04f0, type: 3}
   xpRequired: 0

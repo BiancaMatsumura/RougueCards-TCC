@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: Stats_Card_Velocity
   m_EditorClassIdentifier: 
-  cardName: Carta de Velocidade
-  description: +5 Velocidade
+  cardName: Six of Wands
+  description: + 2% Speed
   cardImage: {fileID: -156791666, guid: b3967a7f6a2361d43b58934f634ef79e, type: 3}
   xpRequired: 0
   bossOnly: 0
   effectType: 0
   statToUpgrade: 10
-  upgradeValue: 2
-  isPercentage: 0
+  upgradeValue: 0.2
+  isPercentage: 1
   rangedWeapon: {fileID: 0}
   meleeWeapon: {fileID: 0}
   instantEffectType: 0

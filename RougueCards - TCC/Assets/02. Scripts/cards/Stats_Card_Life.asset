@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: Stats_Card_Life
   m_EditorClassIdentifier: 
-  cardName: Carta de Vida
+  cardName: Page of Cups
   description: +20 de vida
   cardImage: {fileID: -1861638698, guid: 8681dc0492420e741a7434d137bc914b, type: 3}
   xpRequired: 0

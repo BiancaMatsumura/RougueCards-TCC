@@ -27,6 +27,7 @@ public class Health : MonoBehaviour
 
     void Update()
     {
+        if (!CompareTag("Player")) return;
         if (pStats == null || _isDead || currentHealth >= maxHealth) return;
 
         regenBuffer += pStats.stats.HPRegen.Value * Time.deltaTime;

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: Stats_Card_CollectionRange
   m_EditorClassIdentifier: 
-  cardName: Coleta de Recursos
+  cardName: Ten Of Pentacles
   description: +5% Range Collection
   cardImage: {fileID: 703102375, guid: d66d49a74dbbed143be13ed0c28b3227, type: 3}
   xpRequired: 0
