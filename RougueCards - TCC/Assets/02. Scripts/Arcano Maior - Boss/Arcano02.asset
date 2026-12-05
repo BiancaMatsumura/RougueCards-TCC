@@ -15,8 +15,8 @@ MonoBehaviour:
   bossName: Arcano 02
   bossEnemyData: {fileID: 11400000, guid: 4ffe7196f4318464aa664f902872b734, type: 2}
   xpStageRequired: 4
-  killsRequired: 28
-  timeRequired: 89.6
+  killsRequired: 40
+  timeRequired: 120
   rewardCards:
   - {fileID: 11400000, guid: ad188d32b4556e04e83b492e0521fba5, type: 2}
   - {fileID: 11400000, guid: 0c6592b08335df44492d5c10c5d9e412, type: 2}

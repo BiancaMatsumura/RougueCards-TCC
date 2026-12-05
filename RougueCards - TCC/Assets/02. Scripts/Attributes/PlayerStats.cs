@@ -140,6 +140,7 @@ namespace RougueCards.Attributes
                 StatType.Duration => stats.Duration,
                 StatType.Evasion => stats.Evasion,
                 StatType.Size => stats.Size,
+                StatType.HPRegen => stats.HPRegen,
                 StatType.Knockback => stats.Knockback,
                 // Adicione os outros atributos da StatSheet aqui conforme precisar
                 _ => null

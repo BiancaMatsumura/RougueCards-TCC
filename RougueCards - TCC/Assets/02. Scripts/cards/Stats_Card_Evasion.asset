@@ -10,16 +10,19 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
-  m_Name: The Devil - Boss 1
-  m_EditorClassIdentifier: Assembly-CSharp::CardData
-  cardName: The Devil
-  description: speed
-  cardImage: {fileID: 21300000, guid: 55fffc781d3041c4aaefc0aca995dd0d, type: 3}
+  m_Name: Stats_Card_Evasion
+  m_EditorClassIdentifier: 
+  cardName: Coleta de Recursos
+  description: +2% Evasion
+  cardImage: {fileID: 637756241, guid: 8681dc0492420e741a7434d137bc914b, type: 3}
   xpRequired: 0
-  bossOnly: 1
+  bossOnly: 0
   effectType: 0
-  statToUpgrade: 10
-  upgradeValue: 1
+  statToUpgrade: 3
+  upgradeValue: 2
   isPercentage: 0
   rangedWeapon: {fileID: 0}
   meleeWeapon: {fileID: 0}
+  instantEffectType: 0
+  instantValue: 0
+  instantDuration: 0

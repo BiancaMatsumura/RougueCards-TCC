@@ -23,6 +23,20 @@ public class Health : MonoBehaviour
     private PopusManager popusManager;
 
     private PlayerBuffs buffs;
+    private float regenBuffer;
+
+    void Update()
+    {
+        if (pStats == null || _isDead || currentHealth >= maxHealth) return;
+
+        regenBuffer += pStats.stats.HPRegen.Value * Time.deltaTime;
+        if (regenBuffer >= 1f)
+        {
+            int amount = (int)regenBuffer;
+            regenBuffer -= amount;
+            Heal(amount);
+        }
+    }
 
     void Awake()
     {
@@ -133,6 +147,8 @@ public class Health : MonoBehaviour
 
             if (maxHealth > oldMax && oldMax != 0)
                 currentHealth += (maxHealth - oldMax);
+
+            currentHealth = Mathf.Min(currentHealth, maxHealth);
 
             OnHealthChanged?.Invoke(playerID, currentHealth, maxHealth);
 

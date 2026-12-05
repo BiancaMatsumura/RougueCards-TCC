@@ -23,3 +23,6 @@ MonoBehaviour:
   isPercentage: 0
   rangedWeapon: {fileID: 0}
   meleeWeapon: {fileID: 0}
+  instantEffectType: 0
+  instantValue: 0
+  instantDuration: 0

@@ -57,4 +57,13 @@ public class TutorialPanelAnimation : MonoBehaviour
 
         animator.SetTrigger("Hide");
     }
+
+    public void HidePanelQuickly()
+    {
+        gameObject.SetActive(false);
+    }
+    public void ShowPanelQuickly()
+    {
+        gameObject.SetActive(true);
+    }
 }

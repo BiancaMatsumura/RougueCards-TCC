@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
+  m_Name: Stats_Card_CollectionRange
+  m_EditorClassIdentifier: 
+  cardName: Coleta de Recursos
+  description: +5% Range Collection
+  cardImage: {fileID: 703102375, guid: d66d49a74dbbed143be13ed0c28b3227, type: 3}
+  xpRequired: 0
+  bossOnly: 0
+  effectType: 0
+  statToUpgrade: 12
+  upgradeValue: 0.05
+  isPercentage: 1
+  rangedWeapon: {fileID: 0}
+  meleeWeapon: {fileID: 0}
+  instantEffectType: 0
+  instantValue: 0
+  instantDuration: 0

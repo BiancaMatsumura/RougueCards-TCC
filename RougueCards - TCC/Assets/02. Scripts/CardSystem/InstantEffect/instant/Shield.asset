@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Shield
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Shield
-  description: Block the next hits. 5 Times
+  description: Block the next hits. 2 Times
   cardImage: {fileID: -2113420551, guid: b73170c98b0687049a11fe892d9d04f0, type: 3}
   xpRequired: 0
   bossOnly: 0
@@ -24,5 +24,5 @@ MonoBehaviour:
   rangedWeapon: {fileID: 0}
   meleeWeapon: {fileID: 0}
   instantEffectType: 7
-  instantValue: 5
+  instantValue: 2
   instantDuration: 0

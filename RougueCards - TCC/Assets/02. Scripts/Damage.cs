@@ -1,5 +1,6 @@
 using RougueCards.Attributes;
 using System.Collections;
+using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -12,7 +13,6 @@ public class Damage : MonoBehaviour
     [SerializeField] private float frametime = 0.2f;
     [SerializeField] private float KnockForceTest;
     public float delay;
-
     private Shooter shooter;
     void Awake()
     {

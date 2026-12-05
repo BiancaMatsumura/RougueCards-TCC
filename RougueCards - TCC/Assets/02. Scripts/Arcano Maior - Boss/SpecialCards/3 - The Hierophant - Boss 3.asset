@@ -10,16 +10,16 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
-  m_Name: The Tower - Boss2
+  m_Name: 3 - The Hierophant - Boss 3
   m_EditorClassIdentifier: Assembly-CSharp::CardData
-  cardName: The Tower
-  description: 
-  cardImage: {fileID: 21300000, guid: e731a8c548cf767418a1348bd1019b53, type: 3}
+  cardName: The Hierophant
+  description: +10% Evasion
+  cardImage: {fileID: 21300000, guid: 94dabb684eede70499327649ecf6f56d, type: 3}
   xpRequired: 0
   bossOnly: 1
   effectType: 0
-  statToUpgrade: 0
-  upgradeValue: 0
+  statToUpgrade: 3
+  upgradeValue: 20
   isPercentage: 0
   rangedWeapon: {fileID: 0}
   meleeWeapon: {fileID: 0}

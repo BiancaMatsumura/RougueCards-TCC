@@ -15,6 +15,7 @@ public class CardManager : MonoBehaviour
     [SerializeField] private MenuBlurController menuBlurController;
 
     [SerializeField] private int staggerMs = 60;
+    [SerializeField] private TutorialPanelAnimation tutorialPanel;
     private VisualElement[] slotPanels;
     private Label chooserBanner;
     private Shooter shooter;
@@ -74,7 +75,7 @@ public class CardManager : MonoBehaviour
         yield return null;
 
         LoadCards();
-        PlayEnterAnimation();   // <- nova linha
+        PlayEnterAnimation();
         isLoadingCards = false;
 
         if (controllers != null && controllers.Length > 0)
@@ -135,6 +136,7 @@ public class CardManager : MonoBehaviour
 
     public void ShowPanel()
     {
+        tutorialPanel.HidePanelQuickly();
         menuBlurController.AtivarBlur();
         SetPanelVisible(true);
 
@@ -213,6 +215,8 @@ public class CardManager : MonoBehaviour
     {
         menuBlurController.DesativarBlur();
         SetPanelVisible(false);
+
+        tutorialPanel.ShowPanelQuickly();
 
         AttributeMaestro.Instance?.RestoreLockedPlayerInput();
     }

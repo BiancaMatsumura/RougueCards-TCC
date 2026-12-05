@@ -6,6 +6,7 @@ using UnityEngine.InputSystem.UI;
 using System.Collections;
 using System.Collections.Generic;
 using RougueCards.GameOver;
+using Unity.VisualScripting;
 
 public class UI_Controller : MonoBehaviour
 {
@@ -39,6 +40,7 @@ public class UI_Controller : MonoBehaviour
     private Button finalQuitButton;
     [SerializeField] private Fade sceneLoader;
     [SerializeField] private string finalSceneName;
+    [SerializeField] private FinalCardAnimation finalAnim;
 
     void Awake()
     {
@@ -265,6 +267,13 @@ public class UI_Controller : MonoBehaviour
     }
     void HandleGameCompleted()
     {
+        finalAnim.Tocar();
+        StartCoroutine(StartFinalFade());
+    }
+
+    private IEnumerator StartFinalFade()
+    {
+        yield return new WaitForSeconds(10.0f);
         sceneLoader.StartFade(finalSceneName);
     }
 
