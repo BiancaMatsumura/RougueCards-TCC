@@ -16683,6 +16683,10 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d6b5f0ce2e7c1bf4baefa70f6f96eeee, type: 2}
   - {fileID: 11400000, guid: 44c9170826122114280593d4b8ea39ce, type: 2}
   - {fileID: 11400000, guid: 77856448a1e30894d929133a67e21491, type: 2}
+  bosses_prefabs:
+  - {fileID: 64197260445343202, guid: 07302d4f7c155fe4ba10a99d338c9702, type: 3}
+  - {fileID: 64197260445343202, guid: d54c8ce445f53834eaffd33d4bf0f3de, type: 3}
+  - {fileID: 64197260445343202, guid: 85ffe79bcc79c984b9ca79d930b467aa, type: 3}
   playerProgress: {fileID: 11400000, guid: 00a38000d9bba5a42b1cef107458d7c8, type: 2}
   cardManager: {fileID: 1962024334}
   bossHUD: {fileID: 1962024345}

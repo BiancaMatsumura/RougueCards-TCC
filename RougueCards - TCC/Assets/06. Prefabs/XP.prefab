@@ -127,7 +127,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerProgress: {fileID: 11400000, guid: 00a38000d9bba5a42b1cef107458d7c8, type: 2}
-  xpValue: 20
+  xpValue: 10
   speed: 2
   updateTargetRate: 0.5
   isAttracted: 0

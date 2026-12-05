@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
 using RougueCards.Attributes;
+using System.Linq;
 
 public class BossFightManager : MonoBehaviour
 {
     [Header("Bosses por estágio")]
     public List<ArcanoMaior> bosses;
+    public List<GameObject> bosses_prefabs;
 
     [Header("Referências")]
     public PlayerProgress playerProgress;
@@ -86,7 +88,8 @@ public class BossFightManager : MonoBehaviour
             MusicManager.Instance.Play(condition.bossMusic);
 
         Vector3 pos = spawner.ObterPosicaoAleatoriaProxima(_p1.transform);
-        GameObject bossObj = Instantiate(spawner.Waves[spawner.hordaAtual].prefabsInimigos[0], pos, Quaternion.identity);
+        var wave = spawner.GetWave();
+        GameObject bossObj = Instantiate(bosses_prefabs[wave], pos, Quaternion.identity);
 
         var enemy = bossObj.GetComponent<Enemy>();
         if (enemy != null)

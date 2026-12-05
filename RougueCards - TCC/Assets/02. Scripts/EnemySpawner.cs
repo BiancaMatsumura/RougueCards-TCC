@@ -269,4 +269,8 @@ public class EnemySpawner : MonoBehaviour
             return false;
         }
     }
+    public int GetWave()
+    {
+        return hordaAtual;
+    }
 }
