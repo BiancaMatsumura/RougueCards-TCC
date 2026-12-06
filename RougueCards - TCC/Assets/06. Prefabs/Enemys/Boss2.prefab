@@ -147,8 +147,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 577b11d8b7c653844b77fc8832ec4570, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 25
-  damageInterval: 0.07
+  damage: 46
+  damageInterval: 0.03
 --- !u!114 &4810684557102577108
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -297,5 +297,5 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.81
-  m_Center: {x: -0.1586333, y: 0.5238432, z: -0.03220753}
+  m_Radius: 0.8881874
+  m_Center: {x: -0.0998289, y: 0.5238433, z: -0.01282531}

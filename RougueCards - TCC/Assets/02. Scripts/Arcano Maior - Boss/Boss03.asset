@@ -17,8 +17,8 @@ MonoBehaviour:
   animatorController: {fileID: 0}
   SpawPercent: 100
   speed: 4
-  maxHealth: 500
-  damageToPlayer: 15
+  maxHealth: 600
+  damageToPlayer: 35
   xpValue: 20
   modelScale: 2
   damageSound: {fileID: 8300000, guid: 986f492ba4744e34a8a03248837799a7, type: 3}

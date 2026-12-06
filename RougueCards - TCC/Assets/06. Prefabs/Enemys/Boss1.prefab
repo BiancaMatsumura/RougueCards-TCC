@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8505618911243116112}
   - component: {fileID: 7431327743385352958}
-  - component: {fileID: 5767922539996724424}
   - component: {fileID: 542973585866644192}
   - component: {fileID: -4453271482895477748}
   - component: {fileID: -1223435608833976042}
@@ -19,6 +18,7 @@ GameObject:
   - component: {fileID: 4810684557102577108}
   - component: {fileID: 7740249721388357540}
   - component: {fileID: -2808871390998646428}
+  - component: {fileID: 6758663657758900000}
   m_Layer: 8
   m_Name: Boss1
   m_TagString: Enemy
@@ -57,27 +57,6 @@ MonoBehaviour:
   CooldownBetwenSpawns: 0.5
   knockbackResistance: 0
   slideLife: {fileID: 0}
---- !u!65 &5767922539996724424
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 64197260445343202}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1.5724019, y: 0.9635379, z: 3.027741}
-  m_Center: {x: -0.05638485, y: -0.15028548, z: -0.37760124}
 --- !u!54 &542973585866644192
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -168,8 +147,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 577b11d8b7c653844b77fc8832ec4570, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 18
-  damageInterval: 0.16
+  damage: 37
+  damageInterval: 0.05
 --- !u!114 &4810684557102577108
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -299,3 +278,24 @@ MonoBehaviour:
   force: 1.13
   Duration: 0.5
   maxExecutions: 3
+--- !u!65 &6758663657758900000
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64197260445343202}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.3320975, y: 0.96353793, z: 3.1843824}
+  m_Center: {x: -0.068329096, y: -0.15028548, z: -0.4820361}

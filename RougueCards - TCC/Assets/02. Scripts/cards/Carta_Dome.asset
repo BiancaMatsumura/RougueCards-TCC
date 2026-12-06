@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 648c01704e2900642adcd685752a44b7, type: 3}
   m_Name: Carta_Dome
   m_EditorClassIdentifier: 
-  cardName: Knight Of Swords
+  cardName: Knight Of Wands
   description: 'Oracle: DOMO    Cartomante : MACHADO'
-  cardImage: {fileID: -2113420551, guid: b73170c98b0687049a11fe892d9d04f0, type: 3}
+  cardImage: {fileID: -2090291982, guid: b73170c98b0687049a11fe892d9d04f0, type: 3}
   xpRequired: 0
   bossOnly: 0
   effectType: 1
